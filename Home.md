@@ -7,7 +7,7 @@ A simple application for processing with XSLT.  Features include:
 
 This application is largely just a user interface to the .Net class `XslCompiledTransform` with the option to run a script afterward.
 
-## XSLT Arguments
+## Using XSLT Arguments
 To provide arguments to the XSLT file to use during the transform, 
 
 The syntax rules are:
@@ -20,3 +20,6 @@ So the string: `foo,,bar;usegeneric,,no`
 Gets turned into two parameters:\
 `foo=bar`\
 `usegeneric=no`
+
+## Using Command Line Arguments
+The software can be started with command line arguments to populate values and run 
