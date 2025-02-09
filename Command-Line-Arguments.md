@@ -1,8 +1,8 @@
 # Introduction
-
+The software can be started with command line arguments to populate values and run the transformation.  The command line argument options are listed below.
 
 # Using Command Line Arguments
-The software can be started with command line arguments to populate values and run the transformation.  The command line argument options are listed below.
+The arguments below can be supplied to the software from the command line.  As few or many as desired can be supplied.  The only exception is if the `-run` or `-exit` commands are used.  If these commands are used, all required input must be supplied through some combination of the command line and the internal memory.
 
 - `-inputfile` or `-i` Specifies the XML source file.  Example: `-inputfile "File Name.xml"`
 - `-outputfile` or `-o` Specifies the output file.  Example: `-outputfile "Output.txt"`
