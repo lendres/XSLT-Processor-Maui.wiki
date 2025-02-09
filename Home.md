@@ -31,8 +31,8 @@ The software can be started with command line arguments to populate values and r
 - `-outputfile` or `-o` Specifies the output file.  Example: `-outputfile "Output.txt"`
 - `-xsltfile` or `-t` Specifies the XSLT file to use. Example: `-xsltfile "File Name.xslt"`
 - `-xsltargs` or `-a` Specifies the XSLT arguments.  Example: `-xsltargs "foo,,bar;usegeneric,,no"`
-- `-runpostprocessor` or `-rpp` Specifies that postprocessing should *not* be used.  Example: `-runpostprocessor`
-- `+runpostprocessor` or `+rpp` Specifies that postprocessing *should* be used.  Example: `-runpostprocessor`
-- `-postprocessor` or `-pp` Specifies the postprocesser to use.  Example: `-postprocessor "File Name.bat`"
+- `-runpostprocessor` or `-rpp` Specifies that postprocessing should **not** be used.  Example: `-runpostprocessor`
+- `+runpostprocessor` or `+rpp` Specifies that postprocessing **should** be used.  Example: `+runpostprocessor`
+- `-postprocessor` or `-pp` Specifies the postprocesser to use.  Example: `-postprocessor "File Name.bat"`
 - `-run` or `-r` Specifies that the transformation processing should be run immediately.  All input must be valid and there cannot be any command line argument errors.  This command cannot be combined with the `-exit` command.  Example: `-run`
-- `-exit` or `-e`  Specifies that the transformation processing should be run immediately and then *the software should close itself*.  All input must be valid and there cannot be any command line argument errors.  This command cannot be combined with the `-run` command (using this command implies the `-run` command).  Example: `-exit`
+- `-exit` or `-e`  Specifies that the transformation processing should be run immediately and then **the software should close itself**.  All input must be valid and there cannot be any command line argument errors.  This command cannot be combined with the `-run` command (using this command implies the `-run` command).  Example: `-exit`
